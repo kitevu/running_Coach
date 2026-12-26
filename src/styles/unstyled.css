@@ -1,0 +1,48 @@
+/* PASS 1 — Unstyled Functional Test (per DESIGN.md Section 1: "no styling beyond what is needed to test") */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 16px;
+  max-width: 900px;
+  margin-inline: auto;
+  line-height: 1.45;
+  color: #111;
+  background: #fff;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 16px;
+}
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+button, .file-btn {
+  padding: 8px 12px;
+  min-height: 44px;
+  border: 1px solid #888;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-size: 14px;
+}
+button.active { background: #111; color: #fff; border-color: #111; }
+.file-btn input { display: none; }
+.notice { padding: 8px 12px; background: #f0f0f0; border-left: 3px solid #333; font-size: 14px; }
+.box { border: 1px solid #ccc; padding: 12px 16px; margin-bottom: 16px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+.field-row { margin-top: 12px; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+input, select { padding: 8px; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; font-size: 14px; }
+.row-flagged { background: #fff8e1; }
+.badge { display: inline-block; padding: 2px 6px; border: 1px solid #666; font-size: 12px; }
+.sev-critical { color: #b00020; }
+.sev-warning { color: #9a5b00; }
+.metro-dot { display: inline-block; padding: 6px 12px; border: 1px solid #333; font-weight: bold; }
+.metro-dot.flash { background: #111; color: #fff; }

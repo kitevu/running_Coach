@@ -1,0 +1,12 @@
+# Environment secrets (NEVER commit GARMIN_API_KEY)
+.env
+.env.local
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# Temp archives & OS files
+*.zip
+.DS_Store
+Thumbs.db
